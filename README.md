@@ -2,15 +2,6 @@
 
 <div align="center">
 
-```
- █████╗ ██╗     ███████╗██╗  ██╗    ██╗   ██╗ █████╗ ██████╗  ██████╗ ██╗  ██╗███████╗███████╗███████╗███████╗
-██╔══██╗██║     ██╔════╝╚██╗██╔╝    ██║   ██║██╔══██╗██╔══██╗██╔════╝ ██║  ██║██╔════╝██╔════╝██╔════╝██╔════╝
-███████║██║     █████╗   ╚███╔╝     ██║   ██║███████║██████╔╝██║  ███╗███████║█████╗  █████╗  █████╗  █████╗  
-██╔══██║██║     ██╔══╝   ██╔██╗     ╚██╗ ██╔╝██╔══██║██╔══██╗██║   ██║██╔══██║██╔══╝  ██╔══╝  ██╔══╝  ██╔══╝  
-██║  ██║███████╗███████╗██╔╝ ██╗     ╚████╔╝ ██║  ██║██║  ██║╚██████╔╝██║  ██║███████╗███████╗███████╗███████╗
-╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝      ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚══════╝
-```
-
 **Full Stack Developer | Python Enthusiast | AI/ML Innovator | Open Source Contributor**
 
 <div align="center">
@@ -258,7 +249,7 @@ If you find value in my projects:
 ### Made with ❤️ by Alex Varghese A
 
 **Status:** ✅ Fully Optimized & Production Ready  
-**Version:** 3.0 - Enhanced & SEO Optimized  
+**Version:** 3.1 - Clean & Professional  
 **Last Updated:** June 2026
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Alex-007hack&style=flat-square&color=0D1117)
